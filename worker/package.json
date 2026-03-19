@@ -1,0 +1,22 @@
+{
+  "name": "log-ingestor-worker",
+  "version": "1.0.0",
+  "description": "Log Ingestor BullMQ Worker",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.11.0",
+    "bullmq": "^4.14.3",
+    "dotenv": "^16.3.1",
+    "mongoose": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
