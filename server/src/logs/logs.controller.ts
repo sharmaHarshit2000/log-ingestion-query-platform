@@ -11,7 +11,7 @@ export class LogsController {
   @Post('/logs')
   @HttpCode(HttpStatus.ACCEPTED)
   async ingestLog(@Body() body: CreateLogDto) {
-    console.log(`📥 Received new log from API: "${body.message}". Pushing to BullMQ...`);
+    console.log(`Received new log from API: "${body.message}". Pushing to BullMQ...`);
     await this.logsService.addLogToQueue(body);
     return { message: 'Log accepted for processing' };
   }
